@@ -9,8 +9,6 @@
 <meta property="og:title" content="Ханука с набором! Центр «Маор»">
 <meta property="og:description" content="4–12 декабря 2026. В наборе ХАНУКИЯ! Короткая форма регистрации.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://maor-hanukkah-spb.github.io/preview.jpg">
-<link rel="preload" as="image" href="menorah.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,7 +23,7 @@
     <div class="mr-menorah-wrap">
       <div class="mr-halo"></div>
       <div class="mr-menorah" id="menorah">
-        <img src="menorah.png" alt="Золотая ханукия с девятью горящими свечами" width="1024" height="768">
+        <img data-img="menorah" alt="Золотая ханукия с девятью горящими свечами" width="742" height="665">
       </div>
     </div>
     <h1 class="mr-title"><span class="mr-title-big">Ханука</span><span class="mr-title-small">с набором!</span></h1>
@@ -89,10 +87,10 @@
 
   <section class="mr-finale mr-reveal">
     <div class="mr-crew" aria-hidden="true">
-      <img class="mr-crew-1" src="donut.png" alt="" loading="lazy">
-      <img class="mr-crew-2" src="flame.png" alt="" loading="lazy">
-      <span class="mr-crew-3 mr-candle"><img src="candle.png" alt="" loading="lazy"><span class="mr-candle-flame"></span></span>
-      <img class="mr-crew-4" src="dreidel.png" alt="" loading="lazy">
+      <img class="mr-crew-1" data-img="donut" alt="" loading="lazy">
+      <img class="mr-crew-2" data-img="flame" alt="" loading="lazy">
+      <span class="mr-crew-3 mr-candle"><img data-img="candle" alt="" loading="lazy"><span class="mr-candle-flame"></span></span>
+      <img class="mr-crew-4" data-img="dreidel" alt="" loading="lazy">
     </div>
     <div class="mr-floor" aria-hidden="true"></div>
     <h2 class="mr-h2 mr-h2-center">Ждём вас на Хануке!</h2>
@@ -101,6 +99,7 @@
 
   <div class="mr-sticky" id="sticky"><a class="mr-cta" href="#register" data-go><span class="mr-cta-text">Зарегистрироваться</span><span class="mr-cta-arrow" aria-hidden="true">↓</span></a></div>
 </div>
+<script src="images.js"></script>
 <script src="app.js" defer></script>
 </body>
 </html>
