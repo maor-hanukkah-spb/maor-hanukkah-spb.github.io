@@ -25,7 +25,7 @@
     bg.appendChild(el);
   }
   [['donut',6,4,70,3,0,14],['dreidel',86,9,64,2,2,17],['flame',92,33,54,4,1,12],['candle',3,40,52,5,3,16],['donut',88,58,84,6,4,18],['dreidel',7,72,74,4,1,15],['flame',80,84,60,3,2,13],['candle',14,93,56,2,5,19]].forEach(function (d) {
-    var im = document.createElement('img'); im.className = 'mr-drift'; im.alt = ''; im.src = '' + d[0] + '.png'; im.loading = 'lazy';
+    var im = document.createElement('img'); im.className = 'mr-drift'; im.alt = ''; im.src = window.IMG[d[0]]; im.loading = 'lazy';
     im.style.cssText = 'left:' + d[1] + '%;top:' + d[2] + '%;width:' + d[3] + 'px;filter:blur(' + d[4] + 'px);animation-delay:-' + (d[5] * 2) + 's;animation-duration:' + d[6] + 's';
     bg.appendChild(im);
   });
@@ -35,6 +35,8 @@
     el.style.cssText = 'left:' + ((i * 61 + 5) % 100) + '%;background:' + colors[i % 5] + ';--dx:' + (((i * 29) % 80) - 40) + 'px;animation-duration:' + (9 + (i * 7) % 8) + 's;animation-delay:-' + ((i * 5) % 14) + 's';
     bg.appendChild(el);
   }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-img]'), function (n) { n.src = window.IMG[n.getAttribute('data-img')]; });
 
   // menorah flame glows
   var flames = [[4.7,18.6],[15.2,17.6],[26,17.6],[37.5,16.5],[49.9,6.2],[62.7,16.5],[73.9,17.6],[85,17.6],[95.2,18.6]];
