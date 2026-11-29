@@ -46,7 +46,7 @@ body { background: #061547; }
 .mr-menorah { position: relative; transform: translateZ(40px); animation: mr-float 6s ease-in-out infinite; filter: drop-shadow(0 24px 30px rgba(0,0,0,.45)); }
 .mr-menorah img { display: block; width: 100%; height: auto; }
 @keyframes mr-float { 0%, 100% { transform: translateZ(40px) translateY(0); } 50% { transform: translateZ(40px) translateY(-10px); } }
-.mr-flame-glow { position: absolute; width: 17%; aspect-ratio: 1; margin: -8.5% 0 0 -8.5%; border-radius: 50%; mix-blend-mode: screen;
+.mr-flame-glow { position: absolute; width: 13%; aspect-ratio: 1; margin: -6.5% 0 0 -6.5%; border-radius: 50%; mix-blend-mode: screen;
     background: radial-gradient(closest-side, rgba(255,236,150,.95), rgba(255,170,40,.55) 45%, transparent 75%); animation: mr-flick 1.5s ease-in-out infinite; }
 @keyframes mr-flick { 0%, 100% { opacity: .55; transform: scale(.85, .95); } 25% { opacity: 1; transform: scale(1.1, 1.2) translateX(1px); } 55% { opacity: .7; transform: scale(.95, 1.05) translateX(-1px); } 80% { opacity: .95; transform: scale(1.08, 1.12); } }
 
