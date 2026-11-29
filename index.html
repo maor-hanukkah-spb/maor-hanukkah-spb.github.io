@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ханука с набором! Центр «Маор», 4–12 декабря 2026</title>
+<meta name="description" content="Центр «Маор» приглашает: Ханука с набором, 4–12 декабря 2026. В наборе ханукия! Зарегистрируйтесь на странице.">
+<meta name="theme-color" content="#061547">
+<meta property="og:title" content="Ханука с набором! Центр «Маор»">
+<meta property="og:description" content="4–12 декабря 2026. В наборе ХАНУКИЯ! Короткая форма регистрации.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://maor-hanukkah-spb.github.io/preview.jpg">
+<link rel="preload" as="image" href="menorah.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mr-page js-off" id="top">
+  <div class="mr-bg" aria-hidden="true" id="bg">
+    <div class="mr-aurora mr-aurora-a"></div><div class="mr-aurora mr-aurora-b"></div><div class="mr-aurora mr-aurora-c"></div>
+    <div class="mr-grid"></div>
+  </div>
+
+  <header class="mr-hero" id="stage">
+    <p class="mr-eyebrow">Центр «Маор» приглашает</p>
+    <div class="mr-menorah-wrap">
+      <div class="mr-halo"></div>
+      <div class="mr-menorah" id="menorah">
+        <img src="menorah.png" alt="Золотая ханукия с девятью горящими свечами" width="1024" height="768">
+      </div>
+    </div>
+    <h1 class="mr-title"><span class="mr-title-big">Ханука</span><span class="mr-title-small">с набором!</span></h1>
+    <p class="mr-dates">4–12 декабря 2026</p>
+    <div class="mr-badge"><span class="mr-badge-label">В наборе</span><span class="mr-badge-main">ХАНУКИЯ!</span></div>
+    <a class="mr-cta" href="#register" data-go><span class="mr-cta-shine"></span><span class="mr-cta-text">Зарегистрироваться</span><span class="mr-cta-arrow" aria-hidden="true">↓</span></a>
+    <p class="mr-hint">Короткая форма регистрации ниже</p>
+  </header>
+
+  <section class="mr-section mr-reveal">
+    <h2 class="mr-h2">Как получить набор</h2>
+    <div class="mr-cards">
+      <article class="mr-card mr-card-pink">
+        <svg class="mr-card-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M6 20 24 6l18 14v4H6z" fill="#fff"/><path d="M10 24h28v18H10z" fill="#fff" opacity=".9"/><path d="M20 42V30h8v12z" fill="#e51f74"/></svg>
+        <h3>Заберите в центре «Маор»</h3>
+        <p class="mr-card-big">10:00–17:00</p>
+        <p>Приходите в любое удобное время в эти часы.</p>
+      </article>
+      <article class="mr-card mr-card-yellow">
+        <svg class="mr-card-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M3 12h26v22H3z" fill="#2b1a00"/><path d="M29 18h10l7 9v7H29z" fill="#2b1a00"/><circle cx="13" cy="36" r="5" fill="#ffbf2e" stroke="#2b1a00" stroke-width="3"/><circle cx="37" cy="36" r="5" fill="#ffbf2e" stroke="#2b1a00" stroke-width="3"/></svg>
+        <h3>Доставка домой</h3>
+        <p class="mr-card-big">в удобный час</p>
+        <p>Привезём в дни праздника, 4–12 декабря.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mr-section mr-reveal">
+    <h2 class="mr-h2">Три шага</h2>
+    <ol class="mr-steps">
+      <li><span class="mr-step-n">1</span><div><strong>Зарегистрируйтесь</strong><p>Заполните короткую форму на этой странице.</p></div></li>
+      <li><span class="mr-step-n">2</span><div><strong>Получите набор</strong><p>Заберите в центре или дождитесь доставки домой.</p></div></li>
+      <li><span class="mr-step-n">3</span><div><strong>Зажгите ханукию</strong><p>Пусть праздник будет светлым и весёлым!</p></div></li>
+    </ol>
+  </section>
+
+  <section class="mr-section mr-reveal" id="register">
+    <h2 class="mr-h2">Регистрация</h2>
+    <form class="mr-form" id="form" novalidate>
+      <label class="mr-field"><span>Имя *</span><input type="text" name="name" autocomplete="name"></label>
+      <label class="mr-field"><span>Возраст *</span><input type="text" name="age" inputmode="numeric"></label>
+      <label class="mr-field"><span>Мобильный телефон *</span><input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="mr-field"><span>Полный адрес (город, улица, дом, квартира) *</span><input type="text" name="address" autocomplete="street-address"></label>
+      <div class="mr-field"><span>Как вы хотите получить набор? *</span>
+        <div class="mr-choices" id="choices">
+          <button type="button" class="mr-choice" aria-pressed="false" data-v="Заберу в центре «Маор» (10:00–17:00)">Заберу в центре «Маор» (10:00–17:00)</button>
+          <button type="button" class="mr-choice" aria-pressed="false" data-v="Доставка домой в дни праздника">Доставка домой в дни праздника</button>
+        </div>
+      </div>
+      <label class="mr-field"><span>Если доставка: желаемый день и час (4–12 декабря)</span><input type="text" name="when"></label>
+      <p class="mr-err" id="err-missing" hidden>Заполните, пожалуйста, все поля, отмеченные звёздочкой.</p>
+      <p class="mr-err" id="err-send" hidden>Не удалось отправить. Проверьте интернет и попробуйте ещё раз.</p>
+      <button type="submit" class="mr-cta mr-submit" id="submit"><span class="mr-cta-shine"></span><span class="mr-cta-text" id="submit-text">Отправить</span></button>
+    </form>
+    <div class="mr-form mr-success" id="success" role="status" hidden>
+      <div class="mr-success-mark" aria-hidden="true">✓</div>
+      <h3>Спасибо! Вы зарегистрированы.</h3>
+      <p>Мы свяжемся с вами в ближайшее время. Ханука самеах!</p>
+    </div>
+  </section>
+
+  <section class="mr-finale mr-reveal">
+    <div class="mr-crew" aria-hidden="true">
+      <img class="mr-crew-1" src="donut.png" alt="" loading="lazy">
+      <img class="mr-crew-2" src="flame.png" alt="" loading="lazy">
+      <span class="mr-crew-3 mr-candle"><img src="candle.png" alt="" loading="lazy"><span class="mr-candle-flame"></span></span>
+      <img class="mr-crew-4" src="dreidel.png" alt="" loading="lazy">
+    </div>
+    <div class="mr-floor" aria-hidden="true"></div>
+    <h2 class="mr-h2 mr-h2-center">Ждём вас на Хануке!</h2>
+    <p class="mr-questions">Вопросы: <a href="tel:+79112310083">+7 (911) 231-00-83</a></p>
+  </section>
+
+  <div class="mr-sticky" id="sticky"><a class="mr-cta" href="#register" data-go><span class="mr-cta-text">Зарегистрироваться</span><span class="mr-cta-arrow" aria-hidden="true">↓</span></a></div>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
