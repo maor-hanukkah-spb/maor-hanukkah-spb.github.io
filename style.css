@@ -174,3 +174,9 @@ a.mr-cta { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) { .mr-reveal { opacity: 1; transform: none; } .mr-confetti { display: none; } }
 
 [hidden] { display: none !important; }
+
+.mr-days { font-weight: 800; margin: 4px 0 8px; }
+.mr-addr { font-size: 16px; line-height: 1.5; }
+.mr-addr a, .mr-address a { color: inherit; font-weight: 900; text-decoration: underline; text-underline-offset: 4px; }
+.mr-address { margin-top: 18px; font-size: 17px; color: #d5e0ff; text-align: center; }
+.mr-address a { color: #fff; }
