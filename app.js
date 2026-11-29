@@ -39,7 +39,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-img]'), function (n) { n.src = window.IMG[n.getAttribute('data-img')]; });
 
   // menorah flame glows
-  var flames = [[4.7,18.6],[15.2,17.6],[26,17.6],[37.5,16.5],[49.9,6.2],[62.7,16.5],[73.9,17.6],[85,17.6],[95.2,18.6]];
+  var flames = [[4,29.2],[14.3,25.3],[25.1,20.1],[36.7,14.4],[49.9,3.9],[63.1,14.4],[74.6,20.1],[85.4,25.3],[95.7,29.7]];
   var m = document.getElementById('menorah');
   flames.forEach(function (f, k) {
     var g = document.createElement('span'); g.className = 'mr-flame-glow';
