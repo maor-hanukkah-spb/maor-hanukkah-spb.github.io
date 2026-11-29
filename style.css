@@ -180,3 +180,5 @@ a.mr-cta { text-decoration: none; }
 .mr-addr a, .mr-address a { color: inherit; font-weight: 900; text-decoration: underline; text-underline-offset: 4px; }
 .mr-address { margin-top: 18px; font-size: 17px; color: #d5e0ff; text-align: center; }
 .mr-address a { color: #fff; }
+
+.mr-eyebrow { max-width: min(92vw, 560px); text-align: center; letter-spacing: .08em; line-height: 1.4; border-radius: 20px; }
