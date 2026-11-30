@@ -182,3 +182,7 @@ a.mr-cta { text-decoration: none; }
 .mr-address a { color: #fff; }
 
 .mr-eyebrow { max-width: min(92vw, 560px); text-align: center; letter-spacing: .08em; line-height: 1.4; border-radius: 20px; }
+
+.mr-title { text-align: center; padding: 0 12px; }
+.mr-title-big { font-size: clamp(38px, 11.5vw, 80px); line-height: 1.05; }
+.mr-title-small { font-size: clamp(34px, 10.5vw, 64px); }
