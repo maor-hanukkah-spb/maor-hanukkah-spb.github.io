@@ -43,12 +43,6 @@
         <p class="mr-days">Вт–чт, 1–3 декабря<br>Пятница, 4 декабря: 10:00–15:30</p>
         <p class="mr-addr">Санкт-Петербург, ул. Грибалёвой, 12<br><a href="https://yandex.com/maps/org/yevreyskiy_obshchinny_tsentr_maor/128427013859" target="_blank" rel="noopener">Открыть на карте</a></p>
       </article>
-      <article class="mr-card mr-card-yellow">
-        <svg class="mr-card-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M3 12h26v22H3z" fill="#2b1a00"/><path d="M29 18h10l7 9v7H29z" fill="#2b1a00"/><circle cx="13" cy="36" r="5" fill="#ffbf2e" stroke="#2b1a00" stroke-width="3"/><circle cx="37" cy="36" r="5" fill="#ffbf2e" stroke="#2b1a00" stroke-width="3"/></svg>
-        <h3>Доставка домой</h3>
-        <p class="mr-card-big">в удобный час</p>
-        <p>Привезём в дни праздника, 4–12 декабря.</p>
-      </article>
     </div>
   </section>
 
@@ -56,7 +50,7 @@
     <h2 class="mr-h2">Три шага</h2>
     <ol class="mr-steps">
       <li><span class="mr-step-n">1</span><div><strong>Зарегистрируйтесь</strong><p>Заполните короткую форму на этой странице.</p></div></li>
-      <li><span class="mr-step-n">2</span><div><strong>Получите набор</strong><p>Заберите в центре или дождитесь доставки домой.</p></div></li>
+      <li><span class="mr-step-n">2</span><div><strong>Получите набор</strong><p>Заберите в центре «Маор».</p></div></li>
       <li><span class="mr-step-n">3</span><div><strong>Зажгите ханукию</strong><p>Пусть праздник будет светлым и весёлым!</p></div></li>
     </ol>
   </section>
@@ -68,13 +62,7 @@
       <label class="mr-field"><span>Возраст *</span><input type="text" name="age" inputmode="numeric"></label>
       <label class="mr-field"><span>Мобильный телефон *</span><input type="tel" name="phone" autocomplete="tel"></label>
       <label class="mr-field"><span>Полный адрес (город, улица, дом, квартира) *</span><input type="text" name="address" autocomplete="street-address"></label>
-      <div class="mr-field"><span>Как вы хотите получить набор? *</span>
-        <div class="mr-choices" id="choices">
-          <button type="button" class="mr-choice" aria-pressed="false" data-v="Заберу в центре «Маор» (10:00–17:00)">Заберу в центре «Маор», 1–4 декабря (вт–чт 10:00–17:00, пт 10:00–15:30)</button>
-          <button type="button" class="mr-choice" aria-pressed="false" data-v="Доставка домой в дни праздника">Доставка домой в дни праздника</button>
-        </div>
-      </div>
-      <label class="mr-field"><span>Если доставка: желаемый день и час (4–12 декабря)</span><input type="text" name="when"></label>
+      <label class="mr-field"><span>Если у вас есть особая просьба, напишите нам</span><textarea name="when" rows="3" maxlength="500"></textarea></label>
       <p class="mr-err" id="err-missing" hidden>Заполните, пожалуйста, все поля, отмеченные звёздочкой.</p>
       <p class="mr-err" id="err-send" hidden>Не удалось отправить. Проверьте интернет и попробуйте ещё раз.</p>
       <button type="submit" class="mr-cta mr-submit" id="submit"><span class="mr-cta-shine"></span><span class="mr-cta-text" id="submit-text">Отправить</span></button>
