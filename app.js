@@ -76,14 +76,14 @@
   window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
 
   // form
-  var form = document.getElementById('form'), method = '', sending = false;
+  var form = document.getElementById('form'), method = 'Заберу в центре «Маор» (10:00–17:00)', sending = false;
   var choices = Array.prototype.slice.call(document.querySelectorAll('.mr-choice'));
   choices.forEach(function (b) { b.addEventListener('click', function () { method = b.getAttribute('data-v'); choices.forEach(function (c) { var on = c === b; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); }); }); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (sending) return;
     var f = form.elements, miss = document.getElementById('err-missing'), er = document.getElementById('err-send');
-    var v = { name: f.name.value.trim(), age: f.age.value.trim(), phone: f.phone.value.trim(), address: f.address.value.trim(), when: f.when.value.trim() };
+    var v = { name: f.name.value.trim(), age: f.age.value.trim(), phone: f.phone.value.trim(), address: f.address.value.trim(), when: f.when.value.replace(/\s+/g,' ').trim() };
     if (!v.name || !v.age || !v.phone || !v.address || !method) { miss.hidden = false; return; }
     miss.hidden = true; er.hidden = true; sending = true;
     var st = document.getElementById('submit-text'); st.textContent = 'Отправляем…'; document.getElementById('submit').disabled = true;
