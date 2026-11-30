@@ -190,3 +190,7 @@ a.mr-cta { text-decoration: none; }
 .mr-title { width: 100%; max-width: 100%; overflow: hidden; padding: 0 10px; box-sizing: border-box; }
 .mr-title-big { max-width: 100%; font-size: min(8.6vw, 72px); letter-spacing: 0; line-height: 1.12; padding: 0 .08em; box-sizing: border-box; }
 .mr-title-small { font-size: min(10vw, 60px); }
+
+.mr-field textarea { box-sizing: border-box; width: 100%; min-height: 96px; padding: 12px 14px; border-radius: 14px; border: 2px solid rgba(255,255,255,.35); background: #fff; color: #2b1a00; font-size: 16px; font-family: inherit; resize: vertical; }
+.mr-field textarea:focus { outline: 3px solid #ffbf2e; border-color: #ffbf2e; }
+.mr-cards { grid-template-columns: 1fr !important; max-width: 520px; margin-left: auto; margin-right: auto; }
