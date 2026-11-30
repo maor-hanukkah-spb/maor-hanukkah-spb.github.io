@@ -186,3 +186,7 @@ a.mr-cta { text-decoration: none; }
 .mr-title { text-align: center; padding: 0 12px; }
 .mr-title-big { font-size: clamp(38px, 11.5vw, 80px); line-height: 1.05; }
 .mr-title-small { font-size: clamp(34px, 10.5vw, 64px); }
+
+.mr-title { width: 100%; max-width: 100%; overflow: hidden; padding: 0 10px; box-sizing: border-box; }
+.mr-title-big { max-width: 100%; font-size: min(8.6vw, 72px); letter-spacing: 0; line-height: 1.12; padding: 0 .08em; box-sizing: border-box; }
+.mr-title-small { font-size: min(10vw, 60px); }
